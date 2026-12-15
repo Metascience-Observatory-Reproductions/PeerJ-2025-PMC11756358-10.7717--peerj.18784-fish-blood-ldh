@@ -1,0 +1,15 @@
+block,finding,index,location,cell_text,published,tolerance,rule,fit_tolerance,claimed,note
+F1B1,rng_s_raw_data_numpy_legacy_42,0,Raw Data.sav P12,,464.0252733,5.000000005e-08,round,0.07659243266000001,1,
+F1B1,rng_s_raw_data_numpy_legacy_42,1,Raw Data.sav P13,,624.4425267,6.244425267e-08,round,0.07659243266000001,1,
+F1B1,rng_s_raw_data_numpy_legacy_42,2,Raw Data.sav P14,,135.8993267,5.000000005e-08,round,0.07659243266000001,0,held at the column's bound (clipped)
+F1B1,rng_s_raw_data_numpy_legacy_42,3,Raw Data.sav P15,,178.5966333,5.000000005e-08,round,0.07659243266000001,1,
+F1B1,rng_s_raw_data_numpy_legacy_42,4,Raw Data.sav P16,,442.13778,5.000000005000001e-06,round,0.07659243266000001,1,
+F1B1,rng_s_raw_data_numpy_legacy_42,5,Raw Data.sav P17,,340.01012,5.000000005000001e-06,round,0.07659243266000001,1,
+F1B1,rng_s_raw_data_numpy_legacy_42,6,Raw Data.sav P18,,640.8277467,6.408277467000001e-08,round,0.07659243266000001,1,
+F1B1,rng_s_raw_data_numpy_legacy_42,7,Raw Data.sav P19,,363.7624,5.0000000050000005e-05,round,0.07659243266000001,1,
+F1B1,rng_s_raw_data_numpy_legacy_42,8,Raw Data.sav P20,,249.4590333,5.000000005e-08,round,0.07659243266000001,1,
+F1B1,rng_s_raw_data_numpy_legacy_42,9,Raw Data.sav P21,,901.8236533,9.018236533e-08,round,0.07659243266000001,1,
+F1B1,rng_s_raw_data_numpy_legacy_42,10,Raw Data.sav P22,,518.41708,5.000000005000001e-06,round,0.07659243266000001,1,
+F1B1,rng_s_raw_data_numpy_legacy_42,11,Raw Data.sav P23,,584.9023867,5.849023867e-08,round,0.07659243266000001,1,
+F1B1,rng_s_raw_data_numpy_legacy_42,12,Raw Data.sav P24,,246.6381667,5.000000005e-08,round,0.07659243266000001,1,
+F1B1,rng_s_raw_data_numpy_legacy_42,13,Raw Data.sav P25,,446.1964333,5.000000005e-08,round,0.07659243266000001,1,
